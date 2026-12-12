@@ -1,6 +1,6 @@
 # Provenance and scope
 
-**Status.** This is an unsigned working draft supplied for critical reading. The human initiator chose the question and targets, directed the investigation and requested cross-checks. ChatGPT developed the arguments, wrote and ran the programs, prepared the Lean proofs and drafted the text. The two paths for each finite check were developed in the same AI-assisted project. No AI system is listed as an author. Claude Opus reported separate calculations reproducing the two upper bounds and described the remaining profiles at 118 points. Its original code and logs were unavailable for review. This motivated the new checks on page 5. See [REVIEW.md](REVIEW.md) for a comparison. The mathematical conclusions depend on the arguments and programs provided here.
+**Status.** This is a working draft by Lee Jaewoo (이재우, jaewoolee013@gmail.com), supplied for critical reading. The author chose the question and targets, directed the investigation and requested cross-checks. ChatGPT developed the arguments, wrote and ran the programs, prepared the Lean proofs and drafted the text. The two paths for each finite check were developed in the same AI-assisted project. No AI system is listed as an author. Claude (Anthropic) independently reimplemented the checks of both upper bounds and identified the remaining profiles at 118 points. Its code and logs were added after v0.2 in verification-claude/. Version 0.2 of the note, written before these files were available, says they could not be inspected. See [REVIEW.md](REVIEW.md) for a comparison. The mathematical conclusions depend on the arguments and programs provided here.
 
 ## Prior work and data
 
@@ -11,4 +11,4 @@
 
 ## Reuse
 
-This draft proposes no blanket licence. Credit the original sources for earlier results and coordinate data. Any terms selected by a depositor for original material should respect the rights in all third-party material. No institutional endorsement or priority is implied.
+Original code in this repository is released under the MIT licence. Original text and data are released under CC BY 4.0 (see LICENSE). Credit the original sources for earlier results and coordinate data. No institutional endorsement or priority is implied.

@@ -2,6 +2,8 @@
 
 **A399138 · computational draft v0.2 · 12 December 2026**
 
+**Author:** Lee Jaewoo (이재우), Sungkyunkwan University · jaewoolee013@gmail.com
+
 [Read the six-page note (PDF)](A399138-note.pdf) · [Reproduction guide](REPRODUCE.md) · [Review scope](REVIEW.md) · [Source credits and scope](SOURCES.md)
 
 Let a(n) be the largest number of points of {0,…,n−1}³ with no three distinct points on a common real line. The calculations in this draft give the following intervals.
@@ -27,6 +29,11 @@ Run `sh replay.sh partial` for the new computations and `sh replay.sh eight` for
 
 - [Lean 4.24.0](A399138.lean) checks concrete 74- and 94-point lists under the integer determinant definition, and selected lemmas. See [axiom output](logs/lean.log).
 - The **upper bounds** rely on exhaustive programs in [proof](proof/) and recorded [logs](logs/). They are not Lean theorems. Two implementations share the reductions and data.
-- ChatGPT developed the arguments, code and exposition with human direction. See [disclosure](SOURCES.md). Claude Opus reported separate checks of both bounds. [Review scope](REVIEW.md) distinguishes that account from the programs supplied here.
+- ChatGPT developed the arguments, code and exposition with human direction. See [disclosure](SOURCES.md).
+- **Independent reimplementation.** Claude (Anthropic) rechecked both upper bounds with separate code that shares nothing with [proof](proof/). All key intermediate counts agree. The source code and logs are in [verification-claude](verification-claude/), and [REVIEW.md](REVIEW.md) summarises them. Both checks use the same case split, and neither has a DRAT certificate.
 
-For a short check, run `sh replay.sh points` with Python 3. For all computations, follow [REPRODUCE.md](REPRODUCE.md). Please report a counterexample with coordinates, or a discrepancy with the command, environment and first differing count.
+For a short check, run `sh replay.sh points` with Python 3. For all computations, follow [REPRODUCE.md](REPRODUCE.md). Please report a counterexample with coordinates, or a discrepancy with the command, environment and first differing count, to jaewoolee013@gmail.com or as a GitHub issue.
+
+## Licence
+
+Code: MIT. Text and data written for this project: CC BY 4.0. See [LICENSE](LICENSE). Coordinates and results from earlier work remain credited to their sources in [SOURCES.md](SOURCES.md).

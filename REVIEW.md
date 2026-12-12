@@ -11,11 +11,11 @@ The main results are the same proposed upper bounds as in v0.1. The new material
 
 See [REPRODUCE.md](REPRODUCE.md) for commands. A valid construction of size 118 would make the side-eight upper bound sharp. An exclusion of all three classes would yield the stronger upper bound 117.
 
-## What Claude Opus reported
+## Independent check by Claude
 
-The initiator supplied a conversation reporting a separate AI-assisted check. The earlier report reached 88 and 120. The follow-up reported reproducing the stronger bound 118. We had the written account, without its source archive or raw execution logs. The following comparisons record that account for transparency. They are not premises of the proofs.
+Claude (Anthropic) checked the results separately, with code written from scratch that shares no code with proof/. The first check reached 88 and 120. The second reproduced 118. Its source code, logs and controls were added after v0.2 in [verification-claude](verification-claude/): A399138-independent-check.zip covers 88 and 120, and A399138-118-independent-check.zip covers 118. When v0.2 was written, only the written account was available. The comparison below is not a premise of the proofs.
 
-| Check | Reported by Claude Opus | Included in this release |
+| Check | Claude package (verification-claude/) | Programs in proof/ |
 |---|---|---|
 | Side-eight planar catalogues | 380 full and 79,968 near-full | Same counts, with sorted catalogue comparison |
 | Four equally spaced layers, 15 points each | 800,879,520 pairs, 378,835,965 after filtering, 13,461,443 triples, zero quadruples | Same counts for the middle pair, plus an alternative anchoring with zero quadruples |
